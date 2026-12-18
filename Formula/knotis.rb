@@ -3,8 +3,8 @@ class Knotis < Formula
 
   desc "Teaching-focused extension to Zensical"
   homepage "https://github.com/ttezcann/knotis"
-  url "https://files.pythonhosted.org/packages/ff/01/6254308ab66ff83cf9bcc064cc3a0d19af69904cf67ffc77342d6a9c036c/knotis-0.2.0.tar.gz"
-  sha256 "27616b2e4af76f3498405ce3ee81a99bb5be04831906eef00ccad8ec07310233"
+  url "https://files.pythonhosted.org/packages/62/bc/054e1245767075243437db4b2b62bb49089382c498553a4c9d7dd597e148/knotis-0.2.1.tar.gz"
+  sha256 "f38513944fab0bd9b5bb9f9e15f35fd97d27816b54e8b891594db9dd3c27a61f"
   license "MIT"
 
   depends_on "rust" => :build
@@ -14,11 +14,6 @@ class Knotis < Formula
   resource "click" do
     url "https://files.pythonhosted.org/packages/c7/0e/7fa0ef50764b67090eca4114772a2abf8b6148198475e54c660b97caeee6/click-8.5.0.tar.gz"
     sha256 "ba0d2089de75ea0310e2dde03160e6ca10009947fb95a182f9b54021bb272e34"
-  end
-
-  resource "deepmerge" do
-    url "https://files.pythonhosted.org/packages/38/6e/5cb3548b4d3112fea529375e55e6f3cdc52b8054e3a66f203b1f888ba885/deepmerge-3.0.1.tar.gz"
-    sha256 "35b39a4cb92cf328d6eca61cbbf65f68a37c2ceb3085f0f853cbb2e52a59fc23"
   end
 
   resource "jinja2" do
@@ -62,8 +57,13 @@ class Knotis < Formula
   end
 
   resource "zensical" do
-    url "https://files.pythonhosted.org/packages/bf/02/e10dc98fc5e204500a2b208624696bba28afdac5a3aaa399e4252f4fa1fd/zensical-0.0.72.tar.gz"
-    sha256 "2801fcd8baec6e4d14ada113e03a6fb4c6ec2efa2518dc0ae94ee54ed71c94f1"
+    url "https://files.pythonhosted.org/packages/99/5b/fe76fe145ed17090d79bda16e3689008128aa3b4dc2bef0a61962ba40eb1/zensical-0.1.7.tar.gz"
+    sha256 "317ede866a0aeafb5b67fb5b2d97f086198ceabe3b3a20ce2cfa73e1c4d189a7"
+  end
+
+  resource "zensical-ui" do
+    url "https://files.pythonhosted.org/packages/9b/36/8c865f0b06ff487133510081350ffa176a8b519a5c04d0acf051d4d559d6/zensical_ui-0.0.46.tar.gz"
+    sha256 "ba90f90210f3856fc6a82e82cab720cb285df26c22f395f9b9fd1a026fd4155d"
   end
 
   allow_network_access! :build
